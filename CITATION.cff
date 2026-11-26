@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the associated manuscript."
+title: "Code: post-fire recovery of forests and maquis in eastern Algeria (2001-2025)"
+authors:
+  - family-names: "Gana"
+    given-names: "Mohamed"
+    affiliation: "Frères Mentouri – Constantine 1 University"
+license: MIT
+repository-code: "https://github.com/ganamohammed-ai/algeria-postfire-spectral-recovery"
+version: "1.0.0"
+date-released: "2026-11-26"
+keywords:
+  - wildfire
+  - post-fire recovery
+  - NDVI
+  - MODIS
+  - Algeria
+
+doi: "10.5281/zenodo.24569257"

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+*.npz
+*.tif
+*.vrt
+*.hdf
+*.zip
+# raw rasters and large outputs are not tracked (see README)
+Zenodo_package/

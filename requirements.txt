@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+openpyxl
+# GDAL / rasterio are needed to read the MODIS and land-cover rasters
+# (on Windows they were taken from the ArcGIS Pro Python environment).
+rasterio
